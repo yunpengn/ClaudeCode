@@ -11,6 +11,9 @@ curl -fsSL https://claude.ai/install.sh | bash
 
 ## Configuration
 
+Make sure you have configured the following files:
+- [.claude/CLAUDE.md](.claude/CLAUDE.md)
+
 ## Licence
 
 [GNU General Public Licence 3.0](LICENSE)

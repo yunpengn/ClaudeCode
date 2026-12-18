@@ -34,7 +34,6 @@ npx claude-mem install
 ```
 - Install [claude-hud](https://github.com/jarrodwatts/claude-hud), inside Claude Code
 ```
-/plugin install claude-hud
 /reload-plugins
 /hud
 ```

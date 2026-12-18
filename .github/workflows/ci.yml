@@ -1,0 +1,36 @@
+name: CI pipeline
+
+# Defines when to trigger this workflow
+on:
+  # When pushing commit(s) to main or adding any tag(s).
+  push:
+    branches: [ main ]
+    tags: [ '**' ]
+  # When submitting pull request to main.
+  pull_request:
+    branches: [ main ]
+    tags: [ '**' ]
+
+# Defines all jobs to be run in parallel.
+jobs:
+  # See https://docs.github.com/en/actions/guides
+  validate-links:
+    name: Validate links in README.md
+    runs-on: ubuntu-latest
+    steps:
+      # See https://github.com/actions/checkout
+      - name: Download the repository to $GITHUB_WORKSPACE
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 50
+      # See https://github.com/ruby/setup-ruby
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: 3.3
+      # See https://github.com/actions/setup-ruby
+      - name: Install awesome_bot
+        run: gem install awesome_bot
+      # See https://github.com/dkhamsing/awesome_bot
+      - name: Validate links in Markdown
+        run: awesome_bot README.md --allow-dupe --allow-redirect --allow 401,429 -w localhost --skip-save-results

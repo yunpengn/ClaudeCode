@@ -1,0 +1,34 @@
+{
+  "autoUpdates": false,
+  "hasCompletedOnboarding": true,
+  "hasSeenAutoDefaultNotice": true,
+  "mcpServers": {
+    "context7": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp",
+        "--api-key",
+        "XXXX"
+      ],
+      "env": {}
+    },
+    "exa": {
+      "type": "http",
+      "url": "https://mcp.exa.ai/mcp?tools=web_search_exa,web_search_advanced_exa,web_fetch_exa",
+      "headers": {
+        "X-API-Key": "XXXX"
+      }
+    },
+    "thinking": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "env": {}
+    }
+  }
+}

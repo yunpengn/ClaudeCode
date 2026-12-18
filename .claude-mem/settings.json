@@ -1,0 +1,12 @@
+{
+  "CLAUDE_MEM_CLAUDE_AUTH_METHOD": "gateway",
+  "CLAUDE_MEM_CONTEXT_OBSERVATIONS": "20",
+  "CLAUDE_MEM_MAX_CONCURRENT_AGENTS": "2",
+  "CLAUDE_MEM_MODE": "code--zh",
+  "CLAUDE_MEM_MODEL": "deepseek-flash",
+  "CLAUDE_MEM_PROVIDER": "claude",
+  "CLAUDE_MEM_RUNTIME": "worker",
+  "CLAUDE_MEM_SKIP_TOOLS": "AskUserQuestion,Bash,Grep,ListMcpResourcesTool,Read,ReadMcpResourcesTool,SlashCommand,Skill,TodoWrite,ToolSearch",
+  "CLAUDE_MEM_WORKER_HOST": "127.0.0.1",
+  "CLAUDE_MEM_WORKER_PORT": "37701"
+}
